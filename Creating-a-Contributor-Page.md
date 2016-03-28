@@ -6,8 +6,8 @@ Please follow the instructions on the [README.md](https://github.com/SparkPost/s
 2. Open your new markdown file and add the following yaml to the top and update:
 ```
 ---
-id: aydrian_howard
-name: {first_name}_{last_name}
+id: {first_name}_{last_name}
+name: {Your name}
 title: {Your title}
 company: {Your Company}
 email: {Your Email}
