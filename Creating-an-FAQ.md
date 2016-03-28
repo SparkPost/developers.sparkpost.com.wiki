@@ -6,9 +6,9 @@ Please follow the instructions on the [README.md](https://github.com/SparkPost/s
 2. Open your new markdown file and add the following yaml to the top and update for your question:
 ```
 ---
-question: <Your Question Here>
-author: <Your author ID>
-category: <Questions Category>
+question: {Your Question Here}
+author: {Your author ID}
+category: {Questions Category}
 ---
 ```
 3. Below this you can add the answer for your question. Feel free to format it using [Github Markdown](https://guides.github.com/features/mastering-markdown/) which includes adding links and images.
